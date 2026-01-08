@@ -1,0 +1,8 @@
+I want to build a tool that automatically renames 
+my strava activites once posted if they have a standard
+name "Morning Run", "Morning Ride", "Afternoon Swim", etc.
+
+they should be renamed to put a random emoji each day after the title
+
+I want this to run as soon as an activity is posted
+If the activity is manually renamed afterwards, the script shoudl not re run

@@ -1,0 +1,13 @@
+# Strava API credentials (from https://www.strava.com/settings/api)
+STRAVA_CLIENT_ID=186208
+STRAVA_CLIENT_SECRET=9f6974f7e03bf8e6637c5e2e2e6f512d32bca037
+
+# These will be obtained after OAuth flow
+STRAVA_ACCESS_TOKEN=
+STRAVA_REFRESH_TOKEN=
+
+# Your deployed Vercel URL (update after first deploy)
+REDIRECT_URI=https://strava-jam.vercel.app/auth
+
+# Webhook verification token (any random string)
+WEBHOOK_VERIFY_TOKEN=verified
